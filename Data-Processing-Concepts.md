@@ -4,7 +4,7 @@ When People refer to Big data, they refer to two things.
 -Large Datasets or Technology. But, We are interested in conceptually Large Data Sets.
 
 What defines Big Data?
-- 3 v's of big data.
+- 3 v's of big data defines it.
   - Volume
      The scale of information being handled by data processing systems
   - Velocity
